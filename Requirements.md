@@ -1,6 +1,6 @@
 ### 1. QGIS Server
 
-Assuming you have this already, here is a [tutorial about setting QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial)
+Assuming you have this already, here is a [tutorial about setting QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial) if not.
 
 ### 2. PostgreSQL
 
