@@ -1,7 +1,14 @@
 ### 1. QGIS Server
 
-Assuming you have this already, here is a [tutorial about setting QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial) if not.
+Assuming that you are running on Apache with mod_fastcgi enabled. If you need, here is a [tutorial about setting QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial).
 
 ### 2. PostgreSQL
 
-Database part, with some modifications possible to use also SQLite.
+Database part, with some modifications possible to use also SQLite, but this setup is for PostgreSQL. 
+You will also need tool for working with databases (if possible on your server use pgAdmin3, if not you can use phpPgAdmin).
+
+### 3. PHP (>5.3.7)
+
+You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL.You have to have something like this in your phpinfo
+
+
