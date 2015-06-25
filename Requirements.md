@@ -9,6 +9,6 @@ You will also need tool for working with databases (if possible on your server u
 
 ### 3. PHP (>5.3.7)
 
-You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL.You have to have something like this in your phpinfo
+You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL.
 
 
