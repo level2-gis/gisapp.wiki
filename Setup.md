@@ -1,20 +1,37 @@
+_Written using Ubuntu server 14.04 LTS._
+
 ### 1. Get the code
 Download latest version - [gisapp.zip](https://github.com/uprel/gisapp/archive/master.zip) and move the contents of folder gisapp-master to `/var/www/html/gisapp/` (create necessary folders manually) or use GIT:
 
-`cd /var/www/html/`
-
-`git clone https://github.com/uprel/gisapp.git`
+```
+cd /var/www/html/
+git clone https://github.com/uprel/gisapp.git
+```
 
 At the end you need such file structure:
+```
+/var/www/html/gisapp/:
+- admin
+- client
+- _scripts
+- index.php
+- README.md
+```
+_If you are using other setup folder make appropriate changes._
 
-**/var/www/html/gisapp/**
-* admin
-* client
-* _scripts
-* index.php
-* README.md
+### 2. Apache configuration
+Add this to your apache conf file for site hosting gisapp (look in `/etc/apache2/sites-enabled`):
 
-_If you are using other folder make appropriate changes._
+```
+<Directory /var/www/html/gisapp/_scripts/>
+   Order Deny,allow
+   Deny from all
+</Directory>
+
+RewriteEngine On
+RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/uros/GIS/projects/$1.qgs [QSA,PT]
+RewriteRule ^/gisapp/([^\.]+)$ /gisapp/index.php [PT]
+```
 
 ### 2. User for accessing database
 First it is recommended that you are using different user for working with database instead of default postgres. If you have to create new PGSQL user, open terminal:
