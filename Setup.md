@@ -20,7 +20,7 @@ At the end you need such file structure:
 _If you are using other setup folder make appropriate changes._
 
 ### 2. Apache configuration
-Add this to your apache conf file for site hosting gisapp (look in `/etc/apache2/sites-enabled`):
+Add this to your apache conf file for site hosting gisapp (look in `/etc/apache2/sites-enabled`). Adjust path where you store QGIS projects and configuration files.
 
 ```
 <Directory /var/www/html/gisapp/_scripts/>
@@ -29,16 +29,18 @@ Add this to your apache conf file for site hosting gisapp (look in `/etc/apache2
 </Directory>
 
 RewriteEngine On
-RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/uros/GIS/projects/$1.qgs [QSA,PT]
+RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/user/GIS/projects/$1.qgs [QSA,PT]
 RewriteRule ^/gisapp/([^\.]+)$ /gisapp/index.php [PT]
 ```
 
 ### 2. User for accessing database
 First it is recommended that you are using different user for working with database instead of default postgres. If you have to create new PGSQL user, open terminal:
 
-`sudo su - postgres`
+```
+sudo su - postgres
 
-`createuser -d -E -i -l -P -r -s newuser`
+createuser -d -E -i -l -P -r -s newuser
+```
 
 Be sure to change `newuser` to desired username
 
@@ -49,15 +51,17 @@ Log out as postgres user
 `exit`
 
 ### 3. Create database
-Log in to psql, create new database and run setup script. Database name used in this setup is gisapp. Change `newuser` to your PGSQL user.
+Log in to psql, create new database and run setup script. Database name used in this setup is `gisapp`. Change `newuser` to your PGSQL user.
 
-`sudo -u postgres psql`
+```
+sudo -u postgres psql
 
-`CREATE DATABASE gisapp WITH OWNER = newuser ENCODING = 'UTF8';`
+CREATE DATABASE gisapp WITH OWNER = newuser ENCODING = 'UTF8';
 
-`\connect gisapp`
+\connect gisapp
 
-`\i /var/www/html/gisapp/_scripts/001_setup.sql`
+\i /var/www/html/gisapp/_scripts/001_setup.sql
+```
 
 Just a simple test to see if everything is OK. Type:
 
@@ -65,4 +69,12 @@ Just a simple test to see if everything is OK. Type:
 
 You should get this output:
 
-![](http://level2.si/wordpress/wp-content/uploads/2015/06/Zaslonska-slika-2015-06-28-110545.png)
+```
+gisapp=# SELECT name FROM layers;
+     name     
+--------------
+ google_map
+ google_sat
+ mapquest_map
+(3 rows)
+```
