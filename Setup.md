@@ -1,6 +1,51 @@
-### 1. User for accessing database
-First I recommend that you are using different user for working with database (and not default postgres). If you have to create new PGSQL user, open terminal:
+### 1. Get the code
+Download latest version - [gisapp.zip](https://github.com/uprel/gisapp/archive/master.zip) and move the contents of folder gisapp-master to `/var/www/html/gisapp/` (create necessary folders manually) or use GIT:
 
-`sudo su - postgrescreateuser -d -E -i -l -P -r -s newuser`
+`cd /var/www/html/`
 
+`git clone https://github.com/uprel/gisapp.git`
 
+At the end you need such file structure:
+
+**/var/www/html/gisapp/**
+* admin
+* client
+* _scripts
+* index.php
+* README.md
+
+_If you are using other folder make appropriate changes._
+
+### 2. User for accessing database
+First it is recommended that you are using different user for working with database instead of default postgres. If you have to create new PGSQL user, open terminal:
+
+`sudo su - postgres`
+
+`createuser -d -E -i -l -P -r -s newuser`
+
+Be sure to change `newuser` to desired username
+
+Enter new password when prompted
+
+Log out as postgres user
+
+`exit`
+
+### 3. Create database
+Log in to psql, create new database and run setup script. Database name used in this setup is gisapp. Change `newuser` to your PGSQL user.
+
+`sudo -u postgres psql`
+
+`CREATE DATABASE gisapp WITH OWNER = newuser ENCODING = 'UTF8';`
+
+`\connect gisapp`
+
+`\i /var/www/html/gisapp/_scripts/001_setup.sql`
+
+Just a simple test to see if everything is OK. Type:
+
+`SELECT name FROM layers;`
+
+You should get this output:
+
+![](http://level2.si/wordpress/wp-content/uploads/2015/06/Zaslonska-slika-2015-06-28-110545.png)
