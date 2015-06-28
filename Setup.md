@@ -33,7 +33,7 @@ RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/user/GIS/projects/$
 RewriteRule ^/gisapp/([^\.]+)$ /gisapp/index.php [PT]
 ```
 
-### 2. User for accessing database
+### 3. User for accessing database
 First it is recommended that you are using different user for working with database instead of default postgres. If you have to create new PGSQL user, open terminal:
 
 ```
@@ -50,7 +50,7 @@ Log out as postgres user
 
 `exit`
 
-### 3. Create database
+### 4. Create database
 Log in to psql, create new database and run setup script. Database name used in this setup is `gisapp`. Change `newuser` to your PGSQL user.
 
 ```
