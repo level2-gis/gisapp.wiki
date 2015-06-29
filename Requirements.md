@@ -1,6 +1,6 @@
 ### 1. QGIS Server
 
-Assuming that you are running on Apache with mod_fastcgi enabled. If you need, here is a [tutorial about setting QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial).
+Assuming that you are running on Apache with mod_fastcgi enabled. If you need, here is a [tutorial about installing QGIS Server](http://hub.qgis.org/projects/quantum-gis/wiki/qgis_server_tutorial).
 
 ### 2. PostgreSQL
 
@@ -9,6 +9,10 @@ You will also need tool for working with databases (if possible on your server u
 
 ### 3. PHP (>5.3.7)
 
-You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL.
+You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL. In your phpinfo output you should have something like this
 
+![](http://level2.si/wordpress/wp-content/uploads/2015/06/Zaslonska-slika-2015-06-29-201552.png)
 
+If not, you can install it using
+
+`sudo apt-get install php5-pgsql`
