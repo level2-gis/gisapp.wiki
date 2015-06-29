@@ -78,3 +78,19 @@ gisapp=# SELECT name FROM layers;
  mapquest_map
 (3 rows)
 ```
+### 5. Settings.php
+
+Copy `/var/www/html/gisapp/admin/settings_template.php` to `settings.php`
+Open `settings.php` and edit correct values for database, user and project location:
+
+```
+//database connection
+define('DB_CONN_STRING','pgsql:host=localhost;port=5432;dbname=gisapp');
+
+//db user
+define('DB_USER','username');
+define('DB_PWD','password');
+
+//project location
+define('PROJECT_PATH','/home/user/GIS/projects/');
+```
