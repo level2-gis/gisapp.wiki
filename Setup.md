@@ -81,6 +81,7 @@ gisapp=# SELECT name FROM layers;
 ### 5. Settings.php
 
 Copy `/var/www/html/gisapp/admin/settings_template.php` to `settings.php`
+
 Open `settings.php` and edit correct values for database, user and project location:
 
 ```
