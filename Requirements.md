@@ -11,7 +11,7 @@ You will also need tool for working with databases (if possible on your server u
 
 You alse need to have enabled PDO driver pdo_pgsql for PostgreSQL. In your phpinfo output you should have something like this
 
-![](http://level2.si/wordpress/wp-content/uploads/2015/06/Zaslonska-slika-2015-06-29-201552.png)
+![](http://level2.si/wordpress/wp-content/uploads/2015/06/Zaslonska-slika-2015-06-29-201552-e1435601820535.png)
 
 If not, you can install it using
 
