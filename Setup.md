@@ -95,3 +95,8 @@ define('DB_PWD','password');
 //project location
 define('PROJECT_PATH','/home/user/GIS/projects/');
 ```
+### 6. Test
+
+You have now finished basic setup. If you navigate your browser to [http://localhost/gisapp/test](http://localhost/gisapp/test) and try to login as test, test you will receive **User doesn't exist** error.
+
+Now you can continue with adding new users and projects to complete the setup.
