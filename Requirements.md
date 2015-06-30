@@ -4,8 +4,7 @@ Assuming that you are running on Apache with mod_fastcgi enabled. If you need, h
 
 ### 2. PostgreSQL
 
-Database part, with some modifications possible to use also SQLite, but this setup is for PostgreSQL. 
-You will also need tool for working with databases (if possible on your server use pgAdmin3, if not you can use phpPgAdmin).
+Database part, with some modifications possible to use also SQLite, but this setup is for PostgreSQL. You will have to work directly with database. You can use pgAdmin3, or phpPgAdmin for that purpose, if either is not possible you will be stuck with SQL queries runnning from pgsql.
 
 ### 3. PHP (>5.3.7)
 
