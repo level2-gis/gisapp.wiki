@@ -32,6 +32,10 @@ RewriteEngine On
 RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/user/GIS/projects/$1.qgs [QSA,PT]
 RewriteRule ^/gisapp/([^\.]+)$ /gisapp/index.php [PT]
 ```
+You have to restart apache to enable this changes.
+
+`sudo service apache2 restart`
+
 
 ### 3. User for accessing database
 First it is recommended that you are using different user for working with database instead of default postgres. If you have to create new PGSQL user, open terminal:
