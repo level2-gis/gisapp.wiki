@@ -20,7 +20,8 @@ At the end you need such file structure:
 _If you are using other setup folder make appropriate changes._
 
 ### 2. Apache configuration
-Add this to your apache conf file for site hosting gisapp (look in `/etc/apache2/sites-enabled`). Adjust path where you store QGIS projects and configuration files.
+Add following to your Apache configuration file for site hosting gisapp (look in `/etc/apache2/sites-enabled`). Adjust this part with location where you store QGIS projects and configuration files:
+`/home/user/GIS/projects/`
 
 ```
 <Directory /var/www/html/gisapp/_scripts/>
@@ -32,9 +33,9 @@ RewriteEngine On
 RewriteRule ^/wms/(.+)$ /cgi-bin/qgis_mapserv.fcgi?map=/home/user/GIS/projects/$1.qgs [QSA,PT]
 RewriteRule ^/gisapp/([^\.]+)$ /gisapp/index.php [PT]
 ```
-You have to restart apache to enable this changes.
+This should be inside <VirtualHost> tag. You have to reload Apache service to enable this changes.
 
-`sudo service apache2 restart`
+`sudo service apache2 reload
 
 
 ### 3. User for accessing database
