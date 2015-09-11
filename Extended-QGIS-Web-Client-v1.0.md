@@ -1,4 +1,6 @@
-This is documentation for setting up Extended QGIS Web Client. Guide is written using Ubuntu 14.04.
+This is documentation for setting up **Extended QGIS Web Client v1.0.**
+
+_Guide is written using Ubuntu 14.04._
 
 1. [Requirements](/uprel/gisapp/wiki/1.-Requirements)
 1. [Setup](/uprel/gisapp/wiki/2.-Setup)
