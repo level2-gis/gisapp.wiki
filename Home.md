@@ -8,3 +8,4 @@ _Guide is written for a system with Ubuntu 14.04._
 1. [Start client](/uprel/gisapp/wiki/4.-Start-client)
 1. [Project configuration](/uprel/gisapp/wiki/5.-Project-configuration)
 1. [Translations](/uprel/gisapp/wiki/6.-Translations)
+1. [Cache Management](/uprel/gisapp/wiki/7.-Cache-Management)
