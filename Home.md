@@ -9,5 +9,5 @@ _In general this guide is written for a system with Ubuntu 14.04, unless otherwi
 1. [Project configuration](/uprel/gisapp/wiki/5.-Project-configuration)
 1. [Translations](/uprel/gisapp/wiki/6.-Translations)
 1. [Cache Management](/uprel/gisapp/wiki/7.-Cache-Management)
-1. [Plugins](/uprel/gisapp/wiki/Plugins)
-1. [Troubleshooting](/uprel/gisapp/wiki/Troubleshooting)
+1. [Plugins](/uprel/gisapp/wiki/8.-Plugins)
+1. [Troubleshooting](/uprel/gisapp/wiki/9.-Troubleshooting)
