@@ -1,4 +1,4 @@
-This is documentation for setting up **Extended QGIS Web Client v1.6**
+This is documentation for setting up **Extended QGIS Web Client v1.6 and higher**
 
 _In general this guide is written for a system with Ubuntu 14.04, unless otherwise written._
 
