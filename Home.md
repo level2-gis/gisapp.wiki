@@ -1,6 +1,6 @@
 This is documentation for setting up **Extended QGIS Web Client v1.6 and higher**
 
-_In general this guide is written for a system with Ubuntu 14.04, unless otherwise written._
+_In general this guide is written for a system with Ubuntu 14.04 or later._
 
 1. [Requirements](/uprel/gisapp/wiki/1.-Requirements)
 1. [Setup](/uprel/gisapp/wiki/2.-Setup)
